@@ -4,15 +4,15 @@ Live, re-checked public proxies from **[proxio.io](https://proxio.io)**, mirrore
 Every entry answered a real protocol check within the last 7 days; dead proxies drop off automatically.
 
 <!-- stats:start -->
-Last update: **2026-12-05 01:17 UTC**
+Last update: **2026-12-05 09:11 UTC**
 
 | file | live proxies |
 |---|---:|
-| [`http.txt`](http.txt) | 6,091 |
-| [`https.txt`](https.txt) | 12 |
-| [`socks4.txt`](socks4.txt) | 1,240 |
-| [`socks5.txt`](socks5.txt) | 861 |
-| [`all.txt`](all.txt) / [`all.json`](all.json) | 11,694 |
+| [`http.txt`](http.txt) | 5,952 |
+| [`https.txt`](https.txt) | 9 |
+| [`socks4.txt`](socks4.txt) | 1,236 |
+| [`socks5.txt`](socks5.txt) | 885 |
+| [`all.txt`](all.txt) / [`all.json`](all.json) | 11,701 |
 <!-- stats:end -->
 
 ## Files
